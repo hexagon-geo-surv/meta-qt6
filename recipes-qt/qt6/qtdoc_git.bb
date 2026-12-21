@@ -1,4 +1,4 @@
-LICENSE = "(The-Qt-Company-Commercial | GPL-3.0-only & GFDL-1.3-no-invariants-only & BSD-3-Clause) & Apache-2.0 & CC-BY-4.0 & CC-BY-SA-4.0 & ISC"
+LICENSE = "(LicenseRef-The-Qt-Company-Commercial OR (GPL-3.0-only AND GFDL-1.3-no-invariants-only AND BSD-3-Clause)) AND Apache-2.0 AND CC-BY-4.0 AND CC-BY-SA-4.0 AND ISC"
 LIC_FILES_CHKSUM = " \
     file://LICENSES/Apache-2.0.txt;md5=b4c615f64dff32f71eeed614d13dfd4c \
     file://LICENSES/BSD-3-Clause.txt;md5=cb40fa7520502d8c7a3aea47cae1316c \

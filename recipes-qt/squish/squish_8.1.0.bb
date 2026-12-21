@@ -1,4 +1,4 @@
-LICENSE = "Squish-Commercial-License-Agreement"
+LICENSE = "LicenseRef-Squish-Commercial-License-Agreement"
 LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=899603087536444c628655da3a982a75"
 
 EXCLUDE_FROM_WORLD = "1"
